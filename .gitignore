@@ -1,0 +1,17 @@
+# Java
+*.class
+*.log
+
+# NetBeans
+nbproject/private/
+
+# Build folders
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/

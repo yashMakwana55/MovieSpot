@@ -1,0 +1,75 @@
+/* ===== SCREEN CONTENT AREA ===== */
+.screen-container {
+    flex: 1;
+    padding: 40px;
+    background: #f5f6fa; /* SAME as dashboard */
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #fff;
+    padding: 25px;
+    width: 450px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== HEADER ===== */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-header h2 {
+    margin: 0;
+    color: #333;
+}
+
+/* ===== BUTTON ===== */
+.manage-btn {
+    text-decoration: none;
+    background: #28a745;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.manage-btn:hover {
+    background: #218838;
+}
+
+/* ===== FORM ===== */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== INPUTS ===== */
+form input,
+form select {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+form button {
+    margin-top: 12px;
+    padding: 10px;
+    border: none;
+    background: #007bff;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0056b3;
+}

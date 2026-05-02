@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Model/Movie.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/FeedbackDB.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Controller/MovieDetailServlet.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Controller/HomeServlet.java</file>
+            <file>file:/D:/MovieSpot/UserSide/web/my_bookings.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Controller/FeedbackServlet.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Model/Feedback.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/DBConnection.java</file>
+            <file>file:/D:/MovieSpot/UserSide/web/index.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/PriceDB.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Model/CategoryPrice.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Model/City.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Controller/MyBookingsServlet.java</file>
+            <file>file:/D:/MovieSpot/UserSide/web/login.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/web/movie_detail.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/web/ticket.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/web/register.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/Controller/SeatSelectionServlet.java</file>
+            <file>file:/D:/MovieSpot/UserSide/web/home.css</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/MovieDB.java</file>
+            <file>file:/D:/MovieSpot/UserSide/web/seat_selection.jsp</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/CityDB.java</file>
+            <file>file:/D:/MovieSpot/UserSide/src/java/DBLogic/BookingDB.java</file>
+        </group>
+    </open-files>
+</project-private>
